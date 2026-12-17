@@ -1,6 +1,6 @@
 {
   "name": "simp-nfs",
-  "version": "9.0.2",
+  "version": "9.0.3",
   "author": "SIMP Team",
   "summary": "manages NFS server and client, also PKI and stunnelling",
   "license": "Apache-2.0",
@@ -55,7 +55,7 @@
       },
       {
         "name": "simp/stunnel",
-        "version_requirement": ">= 6.6.0 < 11.0.0"
+        "version_requirement": ">= 6.6.0 < 12.0.0"
       }
     ]
   },

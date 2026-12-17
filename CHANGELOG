@@ -1,3 +1,6 @@
+* Thu Dec 17 2026 Mike Riddle <mike@sicura.us> - 9.0.3
+- Allow simp/stunnel 11.x
+
 * Tue Nov 24 2026 Hazel Caballero <hazel@sicura.us> - 9.0.2
 - Moved the README's "Breaking changes in 9.0.0" section to the top level and
   documented that `/etc/sysconfig/nfs` is always removed
